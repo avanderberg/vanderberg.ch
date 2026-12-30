@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="de-CH">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Content Security Policy, siehe index.html. -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; base-uri 'none'; object-src 'none'; img-src 'self'; style-src 'self'; script-src 'self'; form-action 'none'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+
+  <!-- SEO Primary Meta Tags -->
+  <title>Alexander van der Berg | Cyber Security | Zürich</title>
+  <meta name="description" content="Cyber Security in Zürich: Schwachstellenmanagement, Produktsicherheit, regulatorische Nachweisführung. Eidg. Fachausweis Cyber Security, OSCP+, BSCP.">
+  <meta name="author" content="Alexander van der Berg">
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#1a1a2e">
+  <link rel="canonical" href="https://www.vanderberg.ch/security">
+  <link rel="alternate" hreflang="de" href="https://www.vanderberg.ch/security" />
+  <link rel="alternate" hreflang="en" href="https://www.vanderberg.de/security" />
+  <link rel="alternate" hreflang="x-default" href="https://www.vanderberg.de/security" />
+
+  <!-- Open Graph / Social Media -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.vanderberg.ch/security">
+  <meta property="og:title" content="Alexander van der Berg | Cyber Security | Zürich">
+  <meta property="og:description" content="Cyber Security in Zürich: Schwachstellenmanagement, Produktsicherheit, regulatorische Nachweisführung. Eidg. Fachausweis Cyber Security, OSCP+, BSCP.">
+  <meta property="og:image" content="https://www.vanderberg.ch/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Alexander van der Berg, Software Testing und Cyber Security in Zürich">
+  <meta property="og:locale" content="de_CH">
+  <meta property="og:site_name" content="Alexander van der Berg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Alexander van der Berg | Cyber Security">
+  <meta name="twitter:description" content="Schwachstellenmanagement, Produktsicherheit, Sicherheitsüberprüfung, Regulatorik. Eidg. Fachausweis Cyber Security, OSCP+, BSCP, Associate of ISC2. Zürich.">
+  <meta name="twitter:image" content="https://www.vanderberg.ch/images/og-image.jpg">
+  <meta name="twitter:image:alt" content="Alexander van der Berg, Software Testing und Cyber Security in Zürich">
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/x-icon" href="/images/favicon.ico">
+  <link rel="apple-touch-icon" href="/images/apple-touch-icon.png">
+
+  <!-- Structured Data (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "url": "https://www.vanderberg.ch/security",
+    "inLanguage": "de-CH",
+    "name": "Alexander van der Berg | Cyber Security | Zürich",
+    "mainEntity": {
+      "@type": "Person",
+      "@id": "https://www.vanderberg.ch/#person",
+      "name": "Alexander van der Berg",
+      "url": "https://www.vanderberg.ch/",
+      "description": "Cyber Security mit Schwerpunkt Schwachstellenmanagement und Sicherheitsüberprüfung. Cyber Security Specialist mit eidgenössischem Fachausweis, OSCP+, BSCP, Associate of ISC2.",
+      "knowsAbout": [
+        "Schwachstellenmanagement",
+        "Vulnerability Management",
+        "Patchmanagement",
+        "Sicherheitsüberprüfung",
+        "Security Assessment",
+        "Penetration Testing",
+        "Cyber Security",
+        "Informationssicherheit",
+        "Produktsicherheit",
+        "Product Security",
+        "Sicherheitsfreigabe",
+        "Regulatorische Konformitätsprüfung",
+        "PSD2",
+        "DSGVO",
+        "Secure SDLC"
+      ],
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Cyber Security Specialist mit eidgenössischem Fachausweis"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "OffSec Certified Professional+ (OSCP+)"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "PortSwigger Burp Suite Certified Practitioner (BSCP)"
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Associate of ISC2"
+        }
+      ]
+    }
+  }
+  </script>
+
+  <link rel="stylesheet" href="/assets/styles.css">
+</head>
+<body>
+
+  <a href="#content" class="skip-link">Zum Inhalt springen</a>
+
+  <!-- NAVIGATION -->
+  <nav class="nav" role="navigation" aria-label="Hauptnavigation">
+    <div class="nav-inner">
+      <a href="/" class="nav-logo">van der <span>Berg</span></a>
+      <button type="button" class="nav-toggle" aria-label="Menü öffnen/schliessen" aria-controls="nav-links" aria-expanded="false" id="nav-toggle">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links" role="list">
+        <li><a href="/#about">Über mich</a></li>
+        <li><a href="/testing">Testing</a></li>
+        <li><a href="/security" aria-current="page">Security</a></li>
+        <li><a href="/#projects">Werdegang</a></li>
+        <li><a href="/#testimonials">Referenzen</a></li>
+        <li><a href="/#contact" class="nav-cta">Kontakt</a></li>
+        <li><a href="https://www.vanderberg.de/security" class="lang-switch" lang="en" hreflang="en" aria-label="Switch to English version">EN</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="content" tabindex="-1">
+
+  <!-- HERO -->
+  <section id="top" class="hero" aria-label="Einleitung">
+    <div class="hero-bg" role="presentation" aria-hidden="true"></div>
+    <div class="hero-content">
+      <div class="hero-text">
+        <p class="section-label">Cyber Security</p>
+        <h1>Schwachstellen finden, bewerten, <span>beheben</span></h1>
+        <p class="subtitle">
+          Seit 2011 sind Sicherheitstests Teil meiner Arbeit. Aus dreizehn Jahren in
+          Entwicklungsteams weiss ich, wie Befunde den Weg in ein Release finden.
+        </p>
+        <div class="hero-badges">
+          <span class="badge">Eidg. Fachausweis Cyber Security</span>
+          <span class="badge">OSCP+</span>
+          <span class="badge">BSCP</span>
+          <span class="badge">Associate of ISC2</span>
+        </div>
+        <div class="hero-actions">
+          <a href="#about" class="btn">Mehr über mich</a>
+          <a href="#projects" class="btn btn-outline">Werdegang ansehen</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img
+          src="/images/portrait.webp"
+          srcset="/images/portrait-440.webp 440w, /images/portrait.webp 680w"
+          sizes="(max-width: 768px) 220px, 340px"
+          alt="Alexander van der Berg, Cyber Security in Zürich"
+          class="hero-photo"
+          width="340"
+          height="440"
+          loading="eager"
+          fetchpriority="high"
+        >
+      </div>
+    </div>
+  </section>
+
+  <!-- TRUST BAR -->
+  <section class="trust-bar" aria-label="Kurzprofil">
+    <ul class="trust-bar-inner" role="list">
+      <li class="trust-item">13 Jahre in Entwicklungsteams</li>
+      <li class="trust-item">Reguliertes Umfeld: PSD2, DSGVO</li>
+      <li class="trust-item">Raum Zürich und Zug</li>
+      <li class="trust-item">Deutsch · Englisch · Spanisch</li>
+    </ul>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-image">
+          <img
+            src="/images/photo-on-computer.webp"
+            srcset="/images/photo-on-computer-480.webp 480w, /images/photo-on-computer.webp 800w"
+            sizes="(max-width: 768px) 100vw, 380px"
+            alt="Alexander van der Berg bei der Arbeit"
+            class="about-photo"
+            width="800"
+            height="1067"
+            loading="lazy"
+          >
+        </div>
+        <div class="about-text">
+          <p class="section-label">Über mich</p>
+          <h2 id="about-heading">Ich bin Alexander van der Berg</h2>
+          <p>
+            Sicherheitstests sind seit 2011 Bestandteil meiner Arbeit. Als Tester habe ich
+            Schwachstellen in Webanwendungen gefunden und ihre Behebung verifiziert, später die
+            PSD2-Konformität einer Online-Bank geprüft.
+          </p>
+          <p>
+            Diese Praxis habe ich seit 2022 mit dem eidgenössischen Fachausweis als Cyber Security
+            Specialist formalisiert. Zu seinen Kompetenzfeldern gehören Schwachstellen- und
+            Patchmanagement sowie die Sicherheitsüberprüfung von ICT-Infrastrukturen. OSCP+ und BSCP
+            sind praktische, beaufsichtigte Prüfungen, in denen Schwachstellen in bereitgestellten
+            Prüfumgebungen ausgenutzt werden müssen.
+          </p>
+          <p>
+            Dreizehn Jahre in agilen Entwicklungsteams, in den letzten Stationen mit der
+            Verantwortung für die Freigabe von Releases. Wer diese Verantwortung getragen hat,
+            weiss, warum ein Befund behoben wird und warum ein anderer im Backlog liegen bleibt,
+            und wie man das ändert. Aufgewachsen in Hamburg, lebe ich seit 2022 im Raum Zürich
+            und spreche fliessend Deutsch, Englisch und Spanisch.
+          </p>
+
+          <h3 class="about-cert-heading">Qualifikationen</h3>
+          <ul class="certifications" role="list">
+            <li class="cert-item">Cyber Security Specialist mit eidgenössischem Fachausweis (2023)</li>
+            <li class="cert-item">OffSec Certified Professional+ (OSCP+, 2025, gültig bis August 2028)</li>
+            <li class="cert-item">Burp Suite Certified Practitioner (BSCP, 2024, gültig bis Juli 2029)</li>
+            <li class="cert-item">OffSec Kali Linux Certified Professional (KLCP, 2024)</li>
+            <li class="cert-item">Associate of ISC2 (2024)</li>
+            <li class="cert-item">CompTIA Security+ (2023, gültig bis Oktober 2026)</li>
+            <li class="cert-item">ISTQB Certified Tester Foundation Level (CTFL, 2008)</li>
+            <li class="cert-item">IREB Certified Professional for Requirements Engineering (CPRE, 2010)</li>
+            <li class="cert-item">Certified Scrum Product Owner (CSPO, 2011, gültig bis Juli 2020)</li>
+            <li class="cert-item">Certified ScrumMaster (CSM, 2010, gültig bis Juli 2020)</li>
+            <li class="cert-item">Diplom-Wirtschaftsinformatiker (FH, 2008)</li>
+          </ul>
+
+          <div class="about-actions">
+            <a href="https://www.linkedin.com/in/avanderberg/" target="_blank" rel="noopener noreferrer" class="btn">LinkedIn-Profil</a>
+            <a href="/#contact" class="btn btn-outline">Kontakt aufnehmen</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- KOMPETENZEN -->
+  <section id="services" aria-labelledby="services-heading">
+    <div class="container">
+      <div class="services-intro">
+        <p class="section-label">Kompetenzen</p>
+        <h2 id="services-heading">Meine Schwerpunkte</h2>
+        <p>Ein Befund ist erst erledigt, wenn er behoben ist. Mich interessiert der ganze Weg
+        dorthin: die Schwachstelle finden, ihren Schweregrad beurteilen, die Behebung priorisieren
+        und nachverfolgen.</p>
+      </div>
+      <div class="services-grid">
+
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">🎯</div>
+          <h3>Schwachstellen- und Patchmanagement</h3>
+          <p>Den Schweregrad beurteilen, gegen die Kritikalität des betroffenen Systems oder Produkts
+          abwägen, priorisieren, die Massnahmen mit den zuständigen Teams abstimmen und die Behebung
+          nachverfolgen. Kompetenzfeld des eidgenössischen Fachausweises.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">🕸️</div>
+          <h3>Sicherheitstests in Webanwendungen</h3>
+          <p>Cross-Site-Scripting, SQL-Injection, Path Traversal und SSRF suchen, ihre Auswirkung
+          beurteilen und die Behebung im Retest prüfen. Zertifiziert als Burp Suite Certified Practitioner.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">🖥️</div>
+          <h3>Sicherheitsüberprüfung von Systemen</h3>
+          <p>Umfang und Zielsetzung klären, Werkzeuge wählen, Tests durchführen und Befunde
+          nachvollziehbar berichten. Praktisch nachgewiesen durch OSCP+.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">⚖️</div>
+          <h3>Entscheidung unter Risiko</h3>
+          <p>Jahrelang die finale Release-Freigabe verantwortet: Go oder No-Go, unter Termindruck,
+          mit den Konsequenzen. Dazu die risikobasierte Priorisierung von Fehlerbehebungen.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">📋</div>
+          <h3>Regulatorik &amp; Nachweisführung</h3>
+          <p>Prüfung der PSD2-Konformität im Bankenumfeld, Test einer DSGVO-konformen
+          Tracking-Implementierung. Die Regelwerke wechseln, das Handwerk bleibt dasselbe: Anforderung
+          verstehen, Nachweis führen, freigeben oder zurückweisen. Ohne Beleg gilt eine
+          Anforderung für mich nicht als erfüllt.</p>
+        </article>
+
+        <article class="service-card">
+          <div class="service-icon" aria-hidden="true">📊</div>
+          <h3>Analyse &amp; Secure SDLC</h3>
+          <p>Auswertung von Logdateien und Ereignisprotokollen, Vertiefung in Splunk, Autopsy und
+          Sysmon. Dazu Code-Review und der Betrieb von CI/CD-Pipelines.</p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="apart" aria-labelledby="apart-heading">
+    <div class="container">
+      <p class="section-label">Warum ich?</p>
+      <h2 id="apart-heading">Was mich auszeichnet</h2>
+      <div class="apart-grid">
+
+        <div class="apart-card">
+          <h3>Befunde und Behebung</h3>
+          <p>Ich kann eine Schwachstelle bewerten und weiss zugleich, wie ein Entwicklungsteam
+          eine Korrektur tatsächlich in ein Release bekommt. Meist findet man nur eines von beidem.</p>
+        </div>
+
+        <div class="apart-card">
+          <h3>Eigene Funde und externe Berichte</h3>
+          <p>Cross-Site-Scripting und eine SQL-basierte Denial-of-Service-Schwachstelle habe ich bei
+          der Freigabeprüfung vor dem Go-live gefunden und die Behebung anschliessend verifiziert.
+          Ebenso habe ich die Befunde eines externen Penetrationstests bewertet und priorisiert.</p>
+        </div>
+
+        <div class="apart-card">
+          <h3>Reguliertes Umfeld</h3>
+          <p>PSD2 bei einer Online-Bank, DSGVO bei einem Digitalanbieter: Ich habe geprüft, ob
+          die Umsetzung den Vorgaben entspricht.</p>
+        </div>
+
+        <div class="apart-card">
+          <h3>Ruhig unter Druck</h3>
+          <p>Zuverlässig auch in schwierigen Situationen und bei überfälligen Releases unter
+          Zeitdruck. Ich behalte dabei einen klaren Kopf.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- WERDEGANG -->
+  <section id="projects" aria-labelledby="projects-heading">
+    <div class="container">
+      <p class="section-label">Erfahrung</p>
+      <h2 id="projects-heading">Beruflicher Werdegang</h2>
+      <p class="projects-intro">
+        Dreizehn Jahre in agilen Produktteams, zuletzt bei einer regulierten
+        Online-Bank. In den letzten Stationen habe ich die Freigabe von Releases verantwortet.
+        Das lehrt schnell, welche Befunde ein Go-live blockieren und welche warten können.
+        Sicherheit war dabei Teil der laufenden Arbeit.
+      </p>
+      <div class="projects-list">
+
+        <article class="project-card">
+          <p class="project-sector">Weiterbildung · seit 2022</p>
+          <h3>Cyber Security</h3>
+          <ul>
+            <li>Cyber Security Specialist mit eidgenössischem Fachausweis (2023): Schwachstellen- und
+            Patchmanagement, Sicherheitsüberprüfung der ICT-Infrastruktur, Bedrohungsinformationen,
+            Sicherheitsvorfälle, digitale Forensik</li>
+            <li>OSCP+ (2025) und BSCP (2024): praktische, beaufsichtigte Prüfungen mit Ausnutzung von
+            Schwachstellen in bereitgestellten Prüfumgebungen</li>
+            <li>Vertiefung Incident Response und Windows-Forensik: Splunk, Autopsy, Auswertung von
+            Sysmon- und Windows-Ereignisprotokollen</li>
+            <li>Umzug von Berlin nach Zürich (2022)</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <p class="project-sector">Banking · <span class="nowrap">2019&#8211;2021</span></p>
+          <h3>Online-Bank für Selbständigerwerbende</h3>
+          <ul>
+            <li>Prüfung der PSD2-Konformität</li>
+            <li>Bewertung und Priorisierung der Befunde eines externen Penetrationstests</li>
+            <li>Sicherheitstests im Rahmen der Testkonzeption</li>
+            <li>Verantwortung für die finale Release-Freigabe</li>
+            <li>Mentoring von Junior-Engineers</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <p class="project-sector">Wetterdienst &amp; Digital Media · <span class="nowrap">2018&#8211;2021</span></p>
+          <h3>Web- und Mobile-Angebot mit Tracking</h3>
+          <ul>
+            <li>Test der DSGVO-konformen Tracking-Implementierung</li>
+            <li>Verantwortung für die finale Release-Freigabe</li>
+            <li>Prüfung von Webseiten sowie Android- und iOS-Apps vor dem Go-live</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <p class="project-sector">Big Data / Marktforschung · <span class="nowrap">2015&#8211;2018</span></p>
+          <h3>Big-Data-Analyseplattform</h3>
+          <ul>
+            <li>Konfiguration und Administration der CI/CD-Pipeline</li>
+            <li>Code-Review automatisierter Tests</li>
+            <li>Testkonzeption und Automatisierung für Web-Applikationen</li>
+          </ul>
+        </article>
+
+        <article class="project-card">
+          <p class="project-sector">Medien &amp; E-Commerce · <span class="nowrap">2013&#8211;2015</span></p>
+          <h3>Mobile Apps &amp; Payment-Systeme</h3>
+          <ul>
+            <li>Sicherheitstests neu entwickelter Funktionen</li>
+            <li>Testkonzeption und Test von Online-Payment-Systemen</li>
+            <li>Test und Automatisierung für Apps und mobile Webseiten</li>
+          </ul>
+        </article>
+
+      </div>
+      <p class="projects-note">
+        Weitere Stationen seit 2009:
+        <a href="https://www.linkedin.com/in/avanderberg/" target="_blank" rel="noopener noreferrer">Vollständiger Werdegang auf LinkedIn &#8594;</a>
+      </p>
+    </div>
+  </section>
+
+  <!-- ABSCHLUSS -->
+  <section class="profile-next" aria-labelledby="next-heading">
+    <div class="container">
+      <p class="section-label">Nächster Schritt</p>
+      <h2 id="next-heading">Sprechen wir über Sicherheit</h2>
+      <p>
+        Offen für neue Aufgaben im Raum Zürich und Zug: Cyber Security für ICT und OT sowie
+        Informationssicherheit.
+        In der Sicherheit interessieren mich am meisten Produktsicherheit und Schwachstellenmanagement: die
+        Koordination von Schwachstellen in Produkten und Systemen, ihre Beurteilung und die
+        Verantwortung für die Behebung. Dazu die Sicherheitsüberprüfung, regulierte Umgebungen
+        mit Nachweispflicht, Betriebskontinuität und die Beurteilung von Lieferanten. Mir geht
+        es dabei um die Behebung, nicht um den Bericht.
+      </p>
+      <p>
+        Die andere Hälfte derselben Laufbahn, Teststrategie, Testautomatisierung und
+        Release-Freigabe, beschreibt das Profil Testing.
+      </p>
+      <div class="hero-actions">
+        <a href="/#contact" class="btn">Kontakt aufnehmen</a>
+        <a href="/testing" class="btn btn-outline">Profil Testing</a>
+      </div>
+    </div>
+  </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer role="contentinfo">
+    <div class="footer-inner">
+      <p>© Alexander van der Berg · Zürich, Schweiz</p>
+      <nav class="footer-links" aria-label="Footer-Navigation">
+        <a href="mailto:alexander@vanderberg.de">E-Mail</a>
+        <a href="https://www.linkedin.com/in/avanderberg/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/avanderberg" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="/privacy-policy">Datenschutzerklärung</a>
+        <a href="#top">Nach oben ↑</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="/assets/main.js" defer></script>
+
+</body>
+</html>
